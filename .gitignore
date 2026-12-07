@@ -33,3 +33,10 @@
 
 # Remove nodes for duplicates
 node_modules/
+# Python cache and local run output
+__pycache__/
+*.py[cod]
+*.log
+!Drivers/kickr_climb_and_smart_trainer/sample_data/*.log
+.env
+.pytest_cache/

@@ -107,4 +107,4 @@ def main():
     controller = MQTT_Controller()
 
 if __name__ == '__main__':
-    main()
+    main()
