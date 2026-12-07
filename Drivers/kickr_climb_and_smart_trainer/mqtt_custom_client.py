@@ -42,4 +42,4 @@ class MQTTClientWithSendingFTMSCommands(MQTTClient):
             else:
                 print("The command topic is not idetified.")
         else:
-            print("Skip the invalid command payload.")
+            print("Skip the invalid command payload.")
